@@ -1,0 +1,18 @@
+{
+    "featured": {
+        "id": "dark-knight-real-2008",
+        "imageUrl": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_.jpg",
+        "title": "The Dark Knight",
+        "year": "2008",
+        "duration": "2h 32m",
+        "rating": "PG-13",
+        "description": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+        "cast": [
+            "Christian Bale",
+            "Heath Ledger",
+            "Aaron Eckhart",
+            "Michael Caine"
+        ],
+        "director": "Christopher Nolan"
+    }
+}
